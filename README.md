@@ -6,6 +6,17 @@ A day counts only when the reply is non-empty after trimming. Spaces are blank. 
 
 The install flag `replyEnabled` decides whether the job files or skips. When the flag is off, replies can still be saved and the job records a skip without writing a week file. When the flag is on, the file stores the count and the line. People who ask for notices see an in-app message when a week is filed. No email is sent.
 
+Website: https://imrandev.bd
+
+## Features
+
+- **One prompt a day.** The office saves a single sentence for a date. Staff may add prompts.
+- **A reply you type.** The learner’s box starts empty. The app does not write a reply for them.
+- **Trim before the count.** Spaces do not count. WEEK_REPLIES uses the trimmed text.
+- **replyEnabled.** Turn the flag off and the job skips. Turn it on and the week file is written.
+- **CSV.** Download prompts, replies, and filed week lines from the desk or the office.
+- **Dark and light.** Both themes stay on a deep blue page. The prompt sentence stays white.
+
 ## Stack
 
 Next.js 15 App Router, TypeScript, Tailwind CSS, ESLint, Prisma with SQLite at `prisma/dev.db`, bcryptjs password hashes, and jose HS256 sessions in an httpOnly cookie. Middleware guards the desk, the office, and the CSV routes. There is no Redis, no email delivery, no checkout, no file upload, and no live model.
